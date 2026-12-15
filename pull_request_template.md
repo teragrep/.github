@@ -8,6 +8,11 @@
 
 <!-- Fill check boxes before submitting the pull request. -->
 
+### License
+
+- [ ] I have checked that the project has separate license file and it's up to date
+- [ ] I have checked that new source files have the notice of license correctly attached at the start of file
+
 ### Testing
 
 #### General
@@ -62,4 +67,4 @@
 - [ ] I have checked that my code follows metrics set in Procedure: Method Metrics.
 - [ ] I have checked that my code follows metrics set in Procedure: Object Quality.
 - [ ] I have checked that my code does not have any NULL values.
-- [ ] I have checked my code does not contain FIXME or TODO comments.  
+- [ ] I have checked my code does not contain FIXME or TODO comments.
